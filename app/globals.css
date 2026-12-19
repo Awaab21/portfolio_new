@@ -163,3 +163,9 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
 .msg .row .pill{padding:8px 16px;font-size:13px}
 .tag{font:700 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--ink);color:#fff;margin-left:8px;vertical-align:middle}
 .tag.read{background:#1f6f54}.tag.archived{background:#6c675d}
+
+.elsewhere{margin:44px 0 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-family:var(--hand);font-size:28px;font-weight:600;color:var(--muted)}
+.gh-link{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent;transition:border-color .2s}
+.gh-link:hover{border-color:var(--ink)}
+.gh-inline{display:inline-flex;align-items:center;gap:8px}
+footer .gh-inline{text-decoration:none}

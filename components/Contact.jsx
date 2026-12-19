@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import SplitText from './SplitText';
 import Seal from './Seal';
+import GithubIcon from './GithubIcon';
 import { ME } from '@/data/content';
 
 export default function Contact() {
@@ -16,7 +17,7 @@ export default function Contact() {
       <div className="contact-links reveal" id="contactLinks">
         <a href={ME.instagram} target="_blank" rel="noopener noreferrer">instagram</a>
         <a href={`mailto:${ME.email}`}>{ME.email}</a>
-        <a href={ME.github} target="_blank" rel="noopener noreferrer">github</a>
+        <a href={ME.github} target="_blank" rel="noopener noreferrer" className="gh-inline"><GithubIcon size={24} /> github</a>
         <a href={ME.whatsapp} target="_blank" rel="noopener noreferrer">whatsapp</a>
       </div>
     </div></section>
